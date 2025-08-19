@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="format-detection" content="telephone=no">
+    <title>Lunar Shadow AI - Automated Solana Trading</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" class="moon-logo">
+                        <path d="M50 10 C 20 10, 10 50, 50 90 C 30 70, 30 30, 50 10" fill="url(#moonGradient)"/>
+                        <defs>
+                            <linearGradient id="moonGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#e8e8e8;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#9ca3af;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <div class="chart-overlay">
+                        <svg viewBox="0 0 60 40" class="chart">
+                            <polyline points="5,35 15,30 25,20 35,25 45,10 55,5" 
+                                     fill="none" 
+                                     stroke="url(#chartGradient)" 
+                                     stroke-width="2"/>
+                            <defs>
+                                <linearGradient id="chartGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+                <span>LUNAR SHADOW AI</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#performance">Performance</a></li>
+                <li><a href="#flywheel">Flywheel</a></li>
+            </ul>
+            <button class="join-telegram">Join Telegram</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-logo">
+                <div class="logo-container">
+                    <img src="logo.png" alt="Lunar Shadow AI" class="logo-image" />
+                </div>
+            </div>
+            <h1 class="hero-title">LUNAR SHADOW AI</h1>
+            <p class="hero-subtitle">Harness the Power of AI for Automated Solana Trading</p>
+            <p class="hero-description">
+                Upload your SOL and let our advanced neural networks trade 24/7. 
+                Powered by cutting-edge machine learning algorithms trained on millions of market patterns.
+                Entering beta soon.
+            </p>
+            <div class="hero-actions">
+                <a href="https://t.me/Tradebot54" target="_blank" class="btn-primary large">Join Telegram</a>
+            </div>
+            <div class="stats-row">
+                <div class="stat">
+                    <span class="stat-value"><span id="trades">0</span>M</span>
+                    <span class="stat-label">Total Trades</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value"><span id="apy">0</span>%</span>
+                    <span class="stat-label">Avg. Monthly Return</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value"><span id="users">0</span>K+</span>
+                    <span class="stat-label">Active Traders</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">AI-Powered Trading Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M9 3v18m6-18v18M3 9h18M3 15h18" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Technical Analysis AI</h3>
+                    <p>Deep learning models analyze chart patterns, indicators, and price action to identify high-probability trades</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Lightning Fast Execution</h3>
+                    <p>Sub-second trade execution on Solana's high-performance blockchain</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M12 15l-2 5v-5m2 0l2 5v-5m-2 0V9m0 0l-2-4m2 4l2-4M8 9h8" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Risk Management</h3>
+                    <p>Advanced algorithms using technical indicators to set stop-losses and take-profits automatically</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <circle cx="12" cy="12" r="10" stroke-width="2"/>
+                            <path d="M12 6v6l4 2" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>24/7 Trading</h3>
+                    <p>Never miss an opportunity - our AI trades around the clock across all time zones</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Connect Wallet</h3>
+                    <p>Connect your Phantom or Solflare wallet to get started</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Deposit SOL</h3>
+                    <p>Transfer SOL to your Lunar Shadow trading account</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>AI Takes Over</h3>
+                    <p>Our AI analyzes markets and executes profitable trades</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Earn Returns</h3>
+                    <p>Watch your portfolio grow with automated compounding</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="performance" class="performance">
+        <div class="container">
+            <h2 class="section-title">Live Performance</h2>
+            
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-header">
+                        <span class="metric-title">Average Weekly Return</span>
+                        <span class="metric-badge positive">↑</span>
+                    </div>
+                    <div class="metric-value">+350%</div>
+                    <div class="metric-footer"></div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-header">
+                        <span class="metric-title">Win Rate</span>
+                        <span class="metric-badge">AI</span>
+                    </div>
+                    <div class="metric-value">87.3%</div>
+                    <div class="metric-footer"></div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-header">
+                        <span class="metric-title">Total 24 Hour Volume</span>
+                        <span class="metric-badge">VOL</span>
+                    </div>
+                    <div class="metric-value">$8.4M</div>
+                    <div class="metric-footer"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="flywheel" class="flywheel">
+        <div class="container">
+            <h2 class="section-title">Flywheel</h2>
+            <div class="flywheel-content">
+                <div class="flywheel-diagram">
+                    <div class="flywheel-step">
+                        <h3>1% Fee Collection</h3>
+                        <p>1% fee on each transaction is collected automatically</p>
+                    </div>
+                    <div class="flywheel-arrow">→</div>
+                    <div class="flywheel-step">
+                        <h3>Buy & Burn $SHADOW</h3>
+                        <p>Fees are used to buy and burn $SHADOW tokens, reducing supply</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Let AI Trade for You?</h2>
+            <p>Join thousands of traders earning passive income with Lunar Shadow AI</p>
+            <a href="https://t.me/Tradebot54" target="_blank" class="btn-primary large">Join Telegram</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>LUNAR SHADOW AI</h3>
+                    <p>Automated trading powered by artificial intelligence</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Documentation</a>
+                    <a href="#">API</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#">Twitter</a>
+                    <a href="#">Discord</a>
+                    <a href="#">Telegram</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Lunar Shadow AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
